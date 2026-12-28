@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DermaScan</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>DermaScan</h1><p>Point your camera at a patch of skin, or upload a photo.</p></header>
+<main>
+ <section class="panel">
+  <div class="view"><video id="video" autoplay playsinline muted></video><img id="preview" alt="Selected skin photo" hidden><div class="frame"></div></div>
+  <div class="row"><button id="cam">Start live scan</button><label class="btn">Upload photo<input id="file" type="file" accept="image/*"></label></div>
+ </section>
+ <section class="panel" aria-live="polite">
+  <h2 id="title">Ready to scan</h2><p id="note">Use good light and fill the box with the skin area.</p><div id="bars"></div>
+ </section>
+</main>
+<footer>Educational project, not a medical diagnosis. See a dermatologist for any skin concern.</footer>
+<canvas id="canvas" hidden></canvas><script src="script.js"></script></body></html>
